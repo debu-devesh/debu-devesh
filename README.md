@@ -84,11 +84,4 @@ Currently, I’m **learning cloud technologies** to deploy and scale AI applicat
 
 ---
 
-## 📫 Connect With Me
-
-- GitHub: https://github.com/your-username  
-- LinkedIn: https://linkedin.com/in/your-profile  
-
----
-
 ⭐ *Learning, building, and improving — one system at a time.*
