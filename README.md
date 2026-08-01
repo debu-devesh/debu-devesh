@@ -19,10 +19,8 @@ Currently, I’m **learning cloud technologies** to deploy and scale AI applicat
 ## 🛠️ Tech Stack
 
 **Languages**
-- Java  
 - Python  
-- Dart  
-- C (Basics)
+- C(basics)
 
 **Frameworks & Tools**
 - Flutter  
@@ -36,7 +34,7 @@ Currently, I’m **learning cloud technologies** to deploy and scale AI applicat
 - LLM-based query & analysis workflows  
 - Integrating LLMs into real applications  
 
-**Cloud (Learning)**
+**Cloud**
 - Basics of cloud deployment  
 - Hosting APIs and AI services  
 - Understanding scalability & deployment workflows  
