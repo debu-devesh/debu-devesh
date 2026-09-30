@@ -1,85 +1,98 @@
 # Hi, I'm Devesh Sahoo 👋
 
-🎓 3rd Year CSE Student  
-💡 AI | LLMs | Flutter | Cloud (Learning)  
-🚀 SIH Participant | Hackathon Builder  
-🎬 Video Editor with a Tech Mindset  
+🎓 CSE Student | AWS Certified Solutions Architect – Associate
+☁️ Cloud / DevOps | Python | Terraform | Docker
+🚀 SIH Finalist | Building EVI-SCAN
 
 ---
 
 ## 👨‍💻 About Me
 
-I’m a Computer Science undergraduate focused on **building real-world AI systems**, especially applications powered by **Large Language Models (LLMs)** and mobile-first solutions.
+I'm a Computer Science undergraduate interested in **cloud infrastructure,
+DevOps, and system architecture**.
 
-I enjoy working on **end-to-end projects** — from data and model logic to backend APIs and user-facing apps.  
-Currently, I’m **learning cloud technologies** to deploy and scale AI applications more effectively.
+I enjoy building systems end-to-end — from application logic and
+containerization to infrastructure, deployment, security, and monitoring.
+
+Currently focused on **AWS, Terraform, Docker, CI/CD, and cloud architecture**,
+while continuing to build practical projects around AI-powered applications.
 
 ---
 
 ## 🛠️ Tech Stack
 
 **Languages**
-- Python  
-- C(basics)
+- Python
+- C (basics)
 
-**Frameworks & Tools**
-- Flutter  
-- Flask  
-- TensorFlow / Keras  
-- Git & GitHub  
+**Backend & Application**
+- Flask
+- REST APIs
+- LLM Integration
 
-**AI & LLM Experience**
-- Hands-on experience working with Large Language Models (LLMs)  
-- Prompt design for precise, structured outputs  
-- LLM-based query & analysis workflows  
-- Integrating LLMs into real applications  
+**Cloud & DevOps**
+- AWS
+- Terraform
+- Docker
+- GitHub Actions
+- Amazon ECR
+- Amazon ECS / Fargate
+- Application Load Balancer
+- IAM
+- Secrets Manager
+- CloudWatch
 
-**Cloud**
-- Basics of cloud deployment  
-- Hosting APIs and AI services  
-- Understanding scalability & deployment workflows  
-
----
-
-## 🚀 Projects
-
-### 🔹 EVI SCAN – AI-powered Forensic Analysis System
-- Core AI system designed to analyze structured digital data  
-- LLM-driven query and insight generation  
-- Focus on data integrity, structured parsing, and intelligent analysis  
-- Built with a modular backend architecture  
-
-### 🔹 VisionDX – AI Eye Disease Detection
-- Flutter mobile app with Flask backend  
-- CNN-based image classification  
-- Image upload → AI analysis → diagnostic insights  
-
-### 🔹 FormMitra – AI Navigator for Government Websites
-- LLM-powered assistant for navigating Indian government portals  
-- Multilingual, simple-language guidance  
-- Focused on real-world usability and accessibility  
-
-### 🔹 Plant Disease Detection (AI-based)
-- CNN-based disease identification system  
-- Part of a smart agriculture monitoring workflow  
+**AI**
+- Large Language Models
+- Prompt Engineering
+- NLP / LLM-based workflows
+- TensorFlow / Keras
 
 ---
 
-## 🏆 Achievements & Experience
+## 🚀 Featured Project
 
-- 🏅 Smart India Hackathon (SIH) Participant  
-- 👥 Experience working in collaborative, fast-paced hackathon teams  
-- 🧠 Strong exposure to AI system design and problem-solving  
+### EVI-SCAN — Evidence Vision Intelligence
+
+An AI-assisted digital forensic analysis system designed to help
+investigators analyze structured evidence after forensic extraction.
+
+**Architecture & Engineering**
+- Flask-based backend
+- Structured evidence parsing and analysis
+- LLM-assisted natural-language investigation workflows
+- Dockerized application
+- AWS ECS Fargate deployment
+- Amazon ECR container registry
+- Application Load Balancer
+- IAM & Secrets Manager
+- EFS-based storage
+- Infrastructure managed with Terraform
+- GitHub Actions CI/CD
+- Container vulnerability scanning
+
+Focus areas include **data integrity, controlled AI usage,
+security, reproducibility, and cloud deployment**.
 
 ---
 
-## 📈 Currently Learning
+## 🏆 Achievements
 
-- Cloud platforms & deployment strategies  
-- Advanced LLM integration techniques  
-- AI system scalability & optimization  
-- Writing clean, maintainable production-ready code  
+- Smart India Hackathon (SIH) Finalist
+- AWS Certified Cloud Practitioner
+- AWS Certified Solutions Architect – Associate
 
 ---
 
-⭐ *Learning, building, and improving — one system at a time.*
+## 📚 Currently Building
+
+- Production-oriented AWS deployments
+- Infrastructure as Code with Terraform
+- CI/CD pipelines
+- Cloud security and IAM
+- Observability and monitoring
+- System architecture
+
+---
+
+⭐ Building systems, breaking them, understanding why, and building them better.
